@@ -142,4 +142,4 @@ node scripts/build-site.mjs && node scripts/wasm-smoke.mjs site   # демо (н
 
 ---
 
-Лицензия MIT · Сделано с помощью Claude
+Лицензия MIT
